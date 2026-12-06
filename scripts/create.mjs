@@ -19,7 +19,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "..");
 const TEMPLATES_DIR = path.join(REPO_ROOT, "templates");
-const PITCH_DIR = path.join(REPO_ROOT, "pitch-and-demo");
+const GUIDES_DIR = path.join(REPO_ROOT, "guides");
 
 const TEMPLATE_DESCRIPTIONS = {
   "nextjs-tailwind-starter":
@@ -216,10 +216,10 @@ async function setupEnvFile(targetDir) {
 }
 
 async function copyPitchDocs(targetDir) {
-  if (!(await pathExists(PITCH_DIR))) return false;
+  if (!(await pathExists(GUIDES_DIR))) return false;
   const destDir = path.join(targetDir, "hackathon-docs");
   await mkdir(destDir, { recursive: true });
-  await cp(PITCH_DIR, destDir, { recursive: true });
+  await cp(GUIDES_DIR, destDir, { recursive: true });
   return true;
 }
 

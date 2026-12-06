@@ -1,36 +1,29 @@
 # Hackathon Toolkit
 
-An open-source toolkit that helps developers go from **hackathon idea to live working product** faster.
-
-**Discover** verified free tools and APIs · **Build** with 5 starter templates and a 1-command CLI · **Ship** with a 24-hour roadmap, prompt playbook, and pitch guides.
+Everything you need to go from **hackathon idea to working live demo** faster — curated free tools, verified APIs, 5 starter templates, a 1-command project generator, and practical guides.
 
 ---
 
-## Table of Contents
+## Quick Navigation
 
-- [Quick Start (Project Generator)](#quick-start-project-generator)
-- [Step-by-Step Hackathon Roadmap](#step-by-step-hackathon-roadmap)
-- [Curated Resources](#curated-resources)
+- [Project Generator CLI](#project-generator-cli)
+- [Guides & Playbooks](#guides--playbooks)
 - [Starter Templates](#starter-templates)
-- [Pitch & Submission Playbooks](#pitch--submission-playbooks)
-- [Project Structure](#project-structure)
-- [Contributing & Changelog](#contributing--changelog)
+- [Curated Free Tools & APIs](#curated-free-tools--apis)
+- [Repo Structure](#repo-structure)
 
 ---
 
-## Quick Start (Project Generator)
+## Project Generator CLI
 
-Skip the first 2 hours of setup by generating a working starter project in one command using [`scripts/create.mjs`](./scripts/create.mjs):
+Generate any starter template into a new folder with `.env` pre-created (`node >= 18`, zero dependencies):
 
 ```bash
-# Interactive mode (after cloning)
+# Interactive mode
 node scripts/create.mjs
 
 # Non-interactive example
 node scripts/create.mjs --template nextjs-tailwind-starter --name my-mvp --with-pitch --git --yes
-
-# List all templates
-node scripts/create.mjs --list
 
 # Or run directly from GitHub
 npx github:AyanSen-in/Hackathon-Toolkit
@@ -38,82 +31,124 @@ npx github:AyanSen-in/Hackathon-Toolkit
 
 ---
 
-## Step-by-Step Hackathon Roadmap
+## Guides & Playbooks
 
-Think of a hackathon as a **24–72 hour mini-startup**. Follow these guides in order:
-
-| Step | Focus | Guide |
-| :--- | :--- | :--- |
-| 1. **Find & Plan** | Hackathon platforms, team roles, problem domains, red-flag ideas to avoid | [Project Ideation & Strategy](./guides/PROJECT-IDEATION.md) |
-| 2. **Pick Your Stack** | Fast stack decision matrix for web, Python API, Streamlit, bots & RAG | [Tech Stack Finder](./guides/TECH-STACK-FINDER.md) |
-| 3. **Follow the Clock** | 7-phase sprint plan from Hour 0 to Hour 24 | [24-Hour Hackathon Timeline](./guides/24H-HACKATHON-TIMELINE.md) |
-| 4. **Track Progress** | Copy-paste sprint checklist for your team repo or Notion | [Downloadable 24-Hour Checklist](./guides/24H-HACKATHON-CHECKLIST.md) |
-| 5. **Build Faster with AI** | Prompt templates for scope cutting, DB schemas, UI & pitch scripts | [AI Prompt Playbook](./guides/AI-PROMPT-PLAYBOOK.md) |
-| 6. **Collaborate Cleanly** | Branching rules and fast Git loop so teammates don't break `main` | [Git & Team Workflow](./guides/GIT-TEAM-WORKFLOW.md) |
-| 7. **Deploy Early** | Step-by-step Vercel, Render, Hugging Face Spaces & `ngrok` setup | [Deployment Guide](./guides/DEPLOYMENT-GUIDE.md) |
-
----
-
-## Curated Resources
-
-> **Last verified:** December 2026 — free tiers and credit-card rules are audited directly on provider docs.  
-> **Key:** `No Card` (free without credit card) · `Card Required / Conditional` · `Student Perk`
-
-| Category | What's Inside | Link |
-| :--- | :--- | :--- |
-| **AI, LLMs & Vector DBs** | Google AI Studio, Groq, OpenRouter (`:free`), Ollama, Qdrant Cloud, pgvector, Chroma | [resources/ai-tools.md](./resources/ai-tools.md) |
-| **Free Public APIs** | Open-Meteo, OpenStreetMap/Nominatim, REST Countries, Open Food Facts, GitHub REST, Resend, Stripe Test | [resources/free-apis.md](./resources/free-apis.md) |
-| **Databases & Auth** | Supabase, Neon, Turso, Convex, Firebase Spark, Clerk | [resources/databases.md](./resources/databases.md) |
-| **Frontend & UI/UX** | v0, Bolt.new, Figma, Excalidraw, Mermaid Live, shadcn/ui, daisyUI, Lucide | [resources/frontend.md](./resources/frontend.md) |
-| **Backend & Utilities** | FastAPI, Next.js Route Handlers, Hono, Streamlit, Gradio, UploadThing, ngrok | [resources/backend.md](./resources/backend.md) |
-| **Deployment & Hosting** | Vercel, Netlify, Cloudflare Pages, Render, Railway, HF Spaces, Fly.io, Koyeb | [resources/deployment.md](./resources/deployment.md) |
+- [24-Hour Hackathon Roadmap](./guides/24H-ROADMAP.md) — Finding hackathons, scope cutting, tech stack finder, and hour-by-hour checklist
+- [AI Prompt Playbook](./guides/AI-PROMPTS.md) — Copy-paste prompts for scoping, DB schemas, UI components, APIs, and pitches
+- [Pitch Deck & Demo Checklist](./guides/PITCH-AND-DEMO.md) — 7-slide pitch outline, 30-second hook rule, and demo-day checks
+- [Winning README Template](./guides/WINNING-README-TEMPLATE.md) — Copy-paste README template for Devpost / GitHub submissions
 
 ---
 
 ## Starter Templates
 
-Every folder in [`templates/`](./templates/README.md) contains dependencies, `.env.example`, setup instructions, and a minimal working implementation:
+Browse [`templates/`](./templates/README.md) or generate one with `node scripts/create.mjs`:
 
 | Template | Stack | Best For | Link |
 | :--- | :--- | :--- | :--- |
-| **Next.js + Tailwind Starter** | Next.js 15, TypeScript, Tailwind CSS | Web apps & SaaS MVPs with server-side `/api/chat` | [templates/nextjs-tailwind-starter](./templates/nextjs-tailwind-starter/README.md) |
-| **FastAPI AI Backend** | Python, FastAPI, Pydantic, HTTPX | REST APIs, ML wrappers, CORS + `/health` ready | [templates/fastapi-ai-backend](./templates/fastapi-ai-backend/README.md) |
-| **Streamlit AI App** | Python, Streamlit, HTTPX | Fastest possible pure-Python AI/data demo | [templates/streamlit-ai-app](./templates/streamlit-ai-app/README.md) |
-| **Telegram Bot Starter** | Python, Telegram Bot API, HTTPX | Chat & utility bots with optional LLM replies | [templates/telegram-bot-starter](./templates/telegram-bot-starter/README.md) |
-| **RAG Application Starter** | FastAPI, Local TF-IDF + LLM | Document Q&A over local `.md`/`.txt` files | [templates/rag-starter](./templates/rag-starter/README.md) |
+| **Next.js + Tailwind** | Next.js 15, TypeScript, Tailwind | Web / AI SaaS apps with server-side `/api/chat` | [nextjs-tailwind-starter](./templates/nextjs-tailwind-starter/README.md) |
+| **FastAPI AI Backend** | Python, FastAPI, Pydantic, HTTPX | REST APIs, ML backends, CORS + `/health` ready | [fastapi-ai-backend](./templates/fastapi-ai-backend/README.md) |
+| **Streamlit AI App** | Python, Streamlit, HTTPX | Fastest pure-Python interactive AI demo | [streamlit-ai-app](./templates/streamlit-ai-app/README.md) |
+| **Telegram Bot** | Python, Telegram Bot API, HTTPX | Chat & utility bots with optional LLM replies | [telegram-bot-starter](./templates/telegram-bot-starter/README.md) |
+| **RAG Starter** | FastAPI, Local TF-IDF + LLM | Document Q&A over local `.md`/`.txt` files | [rag-starter](./templates/rag-starter/README.md) |
 
 ---
 
-## Pitch & Submission Playbooks
+## Curated Free Tools & APIs
 
-- [Winning README Template](./pitch-and-demo/WINNING-README-TEMPLATE.md) — Copy-paste project README structure for Devpost / GitHub
-- [7-Slide Pitch Deck Outline](./pitch-and-demo/PITCH-DECK-OUTLINE.md) — 2–3 minute pitch script, 30-second hook & monetization tips
-- [Demo Day Survival Checklist](./pitch-and-demo/DEMO-DAY-CHECKLIST.md) — Final 60-minute checks before submission
+> **Last verified:** December 2026 — check provider docs for current quotas before demo day.
+
+### AI, LLMs & Vector Databases
+
+| Tool | What It Does | Free Tier / Card Policy | Link |
+| :--- | :--- | :--- | :--- |
+| **Google AI Studio (Gemini)** | Fast multimodal LLM API | Free tier with rate limits, no card | [aistudio.google.com](https://aistudio.google.com/) |
+| **Groq** | Ultra-low-latency Llama & Whisper inference | Free tier with RPM/RPD caps, no card | [console.groq.com](https://console.groq.com/) |
+| **OpenRouter** | Unified OpenAI-compatible LLM API | `:free` models available without card | [openrouter.ai](https://openrouter.ai/) |
+| **Hugging Face Inference** | Open text, vision, audio & embedding models | Free rate-limited tier | [huggingface.co](https://huggingface.co/) |
+| **Ollama** | Run open-weight LLMs locally & offline | 100% free local runner | [ollama.com](https://ollama.com/) |
+| **Qdrant Cloud** | Managed vector database | Free 1 GB cluster, no card | [qdrant.tech](https://qdrant.tech/) |
+| **Supabase pgvector** | Vector search inside Postgres | Included in Supabase free tier, no card | [supabase.com](https://supabase.com/modules/vector) |
+| **Chroma** | Embedded vector DB for Python & JS | Free local open-source library | [trychroma.com](https://www.trychroma.com/) |
+
+### Public APIs
+
+| API Name | Authentication | Free Tier | Documentation | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **Open-Meteo** | No API key | Yes (non-commercial) | [open-meteo.com](https://open-meteo.com/en/docs) | Weather & forecasts |
+| **OpenStreetMap / Nominatim** | No API key (User-Agent) | Yes (rate-limited) | [nominatim.org](https://nominatim.org/release-docs/latest/api/Overview/) | Maps & geocoding |
+| **REST Countries** | No API key | Yes | [restcountries.com](https://restcountries.com/) | Country metadata & currencies |
+| **Open Food Facts** | No API key | Yes | [openfoodfacts.github.io](https://openfoodfacts.github.io/openfoodfacts-server/api/) | Nutrition & barcode lookup |
+| **JSONPlaceholder** | No API key | Yes | [jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com/) | Mock REST data |
+| **GitHub REST API** | Optional Token | Yes | [docs.github.com/rest](https://docs.github.com/en/rest) | Developer tools |
+| **Resend** | API Key | Yes (3,000/mo, no card) | [resend.com/docs](https://resend.com/docs) | Transactional emails |
+| **Stripe (Test Mode)** | API Key (Sandbox) | Yes (unlimited test) | [stripe.com/docs/testing](https://stripe.com/docs/testing) | Simulated checkout |
+| **Public APIs Index** | Varies | Directory | [github.com/public-apis/public-apis](https://github.com/public-apis/public-apis) | Finding niche APIs |
+
+### Databases, Auth & BaaS
+
+| Tool | What It Does | Free Tier / Card Policy | Link |
+| :--- | :--- | :--- | :--- |
+| **Supabase** | Postgres, Auth, Storage & Realtime | 2 free projects, no card (pauses after 7d idle) | [supabase.com](https://supabase.com/) |
+| **Neon** | Serverless Postgres with branching | Free 512 MB tier, no card | [neon.tech](https://neon.tech/) |
+| **Turso** | Edge SQLite (libSQL) | Free Starter plan, no card | [turso.tech](https://turso.tech/) |
+| **Convex** | Reactive TypeScript backend & DB | Free Starter plan, no card | [convex.dev](https://www.convex.dev/) |
+| **Firebase** | Auth & Firestore NoSQL DB | Spark free plan, no card | [firebase.google.com](https://firebase.google.com/) |
+| **Clerk** | Drop-in auth UI & user management | Free up to 50K MRUs, no card | [clerk.com](https://clerk.com/) |
+
+### UI, Design & Prototyping
+
+| Tool | What It Does | Link |
+| :--- | :--- | :--- |
+| **v0 by Vercel** | Prompt-to-React/Tailwind UI components | [v0.dev](https://v0.dev/) |
+| **Bolt.new** | Prompt-to-full-stack browser prototypes | [bolt.new](https://bolt.new/) |
+| **Figma** | Collaborative UI design & prototypes | [figma.com](https://www.figma.com/) |
+| **Excalidraw** | Quick architecture diagrams & wireframes | [excalidraw.com](https://excalidraw.com/) |
+| **shadcn/ui** | Copy-paste accessible React + Tailwind components | [ui.shadcn.com](https://ui.shadcn.com/) |
+| **Lucide Icons** | Open-source SVG/React icon library | [lucide.dev](https://lucide.dev/) |
+| **unDraw** | Free customizable SVG illustrations | [undraw.co](https://undraw.co/) |
+
+### Deployment & Hosting
+
+| Platform | Best For | Free Tier / Card Policy | Link |
+| :--- | :--- | :--- | :--- |
+| **Vercel** | Next.js, React, Vite | Free Hobby plan, no card | [vercel.com](https://vercel.com/) |
+| **Netlify** | Static sites & SPAs | Free plan (300 credits/mo cap), no card | [netlify.com](https://www.netlify.com/) |
+| **Cloudflare Pages** | Static & edge apps | Free core hosting, no card | [pages.cloudflare.com](https://pages.cloudflare.com/) |
+| **Render** | FastAPI, Node & Go backends | Free web services, no card (sleeps after 15m idle) | [render.com](https://render.com/) |
+| **Railway** | Full-stack apps & DBs | GitHub-verified $5 trial, then $1/mo free credit | [railway.app](https://railway.app/) |
+| **Hugging Face Spaces** | Streamlit, Gradio & ML demos | Free CPU Spaces, no card | [huggingface.co/spaces](https://huggingface.co/spaces) |
+| **Fly.io** | Dockerized containers | 7-day $1 trial without card; $5/mo plan needs card | [fly.io](https://fly.io/) |
+| **Koyeb** | Container / Python / Node services | Credit card required ($29 pre-auth hold) | [koyeb.com](https://www.koyeb.com/) |
+| **ngrok** | Expose `localhost` in emergencies | Free tunnel tier | [ngrok.com](https://ngrok.com/) |
 
 ---
 
-## Project Structure
+## Repo Structure
 
 ```text
 Hackathon-Toolkit/
-├── README.md                  # Simple index & links
-├── CHANGELOG.md               # Release history
-├── CONTRIBUTING.md            # Resource & template contribution rules
+├── README.md                  # Curated tools, APIs, templates & guide links
+├── CONTRIBUTING.md            # Guidelines for PRs
 ├── LICENSE                    # MIT License
-├── package.json               # CLI entry & markdown validation script
-├── scripts/                   # Project generator CLI & markdown link checker
-├── templates/                 # 5 working starter codebases
-├── resources/                 # Verified tools, free APIs, DBs & hosting
-├── guides/                    # Ideation, prompts, git workflow, roadmap & deploy
-├── pitch-and-demo/            # README, pitch deck & demo day checklists
-└── .github/                   # Issue templates & GitHub Actions markdown check
+├── package.json               # CLI entry for npx
+├── scripts/
+│   └── create.mjs             # 1-command template generator CLI
+├── guides/
+│   ├── 24H-ROADMAP.md         # Ideation, stack finder & 24h sprint checklist
+│   ├── AI-PROMPTS.md          # Copy-paste AI prompts
+│   ├── PITCH-AND-DEMO.md      # 7-slide pitch outline & demo checklist
+│   └── WINNING-README-TEMPLATE.md
+└── templates/
+    ├── nextjs-tailwind-starter/
+    ├── fastapi-ai-backend/
+    ├── streamlit-ai-app/
+    ├── telegram-bot-starter/
+    └── rag-starter/
 ```
 
 ---
 
-## Contributing & Changelog
+## Contributing & License
 
-- Read [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a new tool or starter template.
-- View release notes in [CHANGELOG.md](./CHANGELOG.md).
-- Report broken links, outdated free tiers, or suggest resources via [Issue Templates](./.github/ISSUE_TEMPLATE/suggest-tool.md).
-- Licensed under the [MIT License](./LICENSE).
+See [CONTRIBUTING.md](./CONTRIBUTING.md) · Licensed under [MIT](./LICENSE).

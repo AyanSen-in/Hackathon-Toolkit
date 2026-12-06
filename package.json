@@ -7,8 +7,7 @@
     "hackathon-toolkit": "./scripts/create.mjs"
   },
   "scripts": {
-    "create": "node ./scripts/create.mjs",
-    "check": "node ./scripts/check-markdown.mjs"
+    "create": "node ./scripts/create.mjs"
   },
   "engines": {
     "node": ">=18.0.0"
