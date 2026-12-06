@@ -1,0 +1,17 @@
+{
+  "name": "hackathon-toolkit",
+  "version": "0.1.0",
+  "description": "Curated hackathon tools, playbooks, and zero-friction starter templates.",
+  "type": "module",
+  "bin": {
+    "hackathon-toolkit": "./scripts/create.mjs"
+  },
+  "scripts": {
+    "create": "node ./scripts/create.mjs",
+    "check": "node ./scripts/check-markdown.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

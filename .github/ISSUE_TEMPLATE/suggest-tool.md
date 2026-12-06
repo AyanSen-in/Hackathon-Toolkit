@@ -1,23 +1,27 @@
 ---
-name: Suggest a Hackathon Tool
-about: Propose a new free tool, API, or starter template for the directory
-title: "[Tool] "
+name: New Resource Suggestion
+about: Propose a new free tool, API, or service for hackathon teams
+title: "[Resource] "
 labels: enhancement
 ---
 
 ### Tool Name
-<!-- e.g. Groq -->
+<!-- e.g., Open-Meteo -->
 
-### Official URL
+### Official Website
 <!-- https://... -->
 
 ### Category
-<!-- Ideation / UI-UX / AI-LLMs / Backend-DB / Public APIs / Deployment / Pitch -->
+<!-- ai-tools / free-apis / databases / frontend / backend / deployment -->
 
-### Short Description (1 sentence)
-<!-- What does it do and why is it great for hackathons? -->
+### Description
+<!-- 1 concise sentence: what it does and why it is great for hackathons -->
 
-### Free Tier & Credit Card Check
-- [ ] Has a free tier
-- [ ] Works **without** a credit card (🟢)
+### Pricing / Free-Tier Information
+<!-- Free quota, limits, and whether a credit card is required -->
+- [ ] Free tier works without a credit card (🟢)
+- [ ] Credit card required / conditional (💳)
 - [ ] Student perk only (🎓)
+
+### Authentication Requirements
+<!-- e.g., No API key, API key, GitHub OAuth -->

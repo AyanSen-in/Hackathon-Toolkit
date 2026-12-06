@@ -1,33 +1,38 @@
-# 24-Hour Hackathon Execution Timeline ⏱️
+# ⏱️ 24-Hour Hackathon Roadmap
 
-Most hackathon teams fail not because of bad code, but because they **over-scope early and deploy too late**.
+> **Golden Rule:** Ship one complete vertical slice early. Most teams lose because they over-scope at Hour 1 and deploy at Hour 23.
 
 ---
 
-## Hours 0–2: Scope & Architecture
-- Pick **1 core user flow** that proves your idea. Cut everything else into a "Nice-to-Have" list.
-- Draw a simple 4-box architecture on [Excalidraw](https://excalidraw.com/).
-- Initialize the Git repo, pick a starter template, and split ownership (Frontend / Backend-AI / Design-Pitch).
+## Visual Sprint Flow
 
-## Hours 2–4: Hello World Deployed
-- Deploy an empty skeleton of your frontend + backend **right now**.
-- Confirm environment variables, API keys, and CORS work in production.
+```mermaid
+flowchart LR
+    A["0-2h: Problem & Plan"] --> B["2-4h: UI/UX & Arch"]
+    B --> C["4-10h: Core Build"]
+    C --> D["10-15h: Backend & APIs"]
+    D --> E["15-19h: Test & Debug"]
+    E --> F["19-22h: Deploy & Video"]
+    F --> G["22-24h: Pitch & Submit"]
+```
 
-## Hours 4–14: Core Build Sprint
-- Build the vertical slice end-to-end with **real or realistic data** first.
-- Avoid building custom auth, custom CSS frameworks, or admin dashboards unless they *are* the product.
-- Commit and push small working chunks frequently.
+---
 
-## Hours 14–18: Integration & Polish
-- Connect frontend, backend, AI/APIs, and database.
-- Seed realistic demo data and add clear loading states + error messages.
-- **Feature Freeze at Hour 18:** No major new features after this point!
+## Hour-by-Hour Execution Table
 
-## Hours 18–21: Bug Bash, Video & Deck
-- Test the entire demo flow end-to-end on the deployed URL.
-- Record your **backup demo video** while everything works.
-- Write the `README.md` and build the 7-slide pitch deck.
+| Time | Phase | Key Deliverable | Link / Action |
+| :--- | :--- | :--- | :--- |
+| **Hour 0–2** | **Problem selection and planning** | 1-sentence problem + 1 core user journey | Use [Project Ideation](./PROJECT-IDEATION.md) |
+| **Hour 2–4** | **UI/UX and architecture** | Wireframe + repo initialized + starter chosen | Run `node scripts/create.mjs` + [Tech Stack Finder](./TECH-STACK-FINDER.md) |
+| **Hour 4–10** | **Core development** | Working primary UI + core logic slice | Cut nice-to-haves ruthlessly |
+| **Hour 10–15** | **Backend and integration** | Real APIs, DB & LLM calls wired end-to-end | Seed realistic sample data |
+| **Hour 15–19** | **Testing and debugging** | **Feature freeze at Hour 18**, bug bash | Test mobile & error states |
+| **Hour 19–22** | **Deployment** | Live public URLs + backup demo video | Follow [Deployment Guide](./DEPLOYMENT-GUIDE.md) |
+| **Hour 22–24** | **Pitch preparation and submission** | Devpost/GitHub submitted + 3 timed rehearsals | Use [Demo Day Checklist](../pitch-and-demo/DEMO-DAY-CHECKLIST.md) |
 
-## Hours 21–24: Submit & Rehearse
-- Submit on Devpost / Unstop / DoraHacks at **Hour 22.5** (you can usually update text until deadline, but avoid last-minute upload crashes).
-- Rehearse the 2–3 minute pitch aloud at least **3 times** with a timer.
+---
+
+## 📥 Downloadable Checklist
+
+Grab the standalone checklist you can copy into your repo or Notion:
+👉 **[Download / Copy `24H-HACKATHON-CHECKLIST.md`](./24H-HACKATHON-CHECKLIST.md)**
