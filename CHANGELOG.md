@@ -2,6 +2,17 @@
 
 All notable changes to **Hackathon Toolkit** are documented in this file.
 
+## [2.1.0] - 2026-12-06
+
+### Added
+- `guides/AI-PROMPT-PLAYBOOK.md` with copy-paste prompts for scope cutting, DB schemas, UI components, API integrations, and 3-minute pitch scripts.
+- `guides/GIT-TEAM-WORKFLOW.md` with branching rules and fast team collaboration commands.
+- Expanded `guides/PROJECT-IDEATION.md` with hackathon discovery platforms (Devpost, MLH, Devfolio, Unstop, DoraHacks), balanced team roles, high-impact domains, and red-flag ideas to avoid.
+- Expanded `pitch-and-demo/PITCH-DECK-OUTLINE.md` with the 30-second hook rule and monetization/USP framing.
+
+### Changed
+- Simplified root `README.md` into a clean, image-free link index pointing to all guides, verified resources, starter templates, and pitch playbooks.
+
 ## [2.0.0] - 2026-12-06
 
 ### Added

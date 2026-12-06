@@ -25,9 +25,17 @@ Keep slides **visual, minimal text (max 15–20 words per slide)**, and spend at
 - Simple 3–4 box architecture diagram (e.g., Excalidraw).
 - Call out any tricky technical problem you solved (latency, prompt pipeline, real-time sync).
 
-## Slide 6: Impact & Feasibility (15 sec)
-- Who uses this tomorrow? What is the real-world impact or simple business model?
+## Slide 6: Impact, Monetization & Feasibility (15 sec)
+- Who uses this tomorrow and why is it better than existing alternatives (your USP)?
+- Simple sustainability / monetization model (e.g., Freemium SaaS, B2B API usage, or Campus/Enterprise license).
 
 ## Slide 7: What's Next & Team (10 sec)
 - 2 concrete next steps after the hackathon.
 - Team names + roles + QR code / live link.
+
+---
+
+## Pitching Rules of Thumb
+- **The 30-Second Hook:** Judges decide whether to pay attention in the first 30 seconds — start with a sharp pain point, not "Hi, we are team X."
+- **Live Prototype > Slides:** Spend more time showing your working product than reading bullet points.
+- **Never Live-Code:** Use pre-loaded sample inputs and keep a backup recording ready.
