@@ -1,40 +1,10 @@
-# Contributor Covenant Code of Conduct
+# Code of Conduct
 
-## Our Pledge
+We want **Hackathon Toolkit** to stay welcoming, practical, and helpful for students and builders. By participating in Issues, Pull Requests, or Discussions, you agree to:
 
-We as members, contributors, and leaders pledge to make participation in **Hackathon Toolkit** a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
+- **Be respectful:** Critique ideas and tool choices constructively; never attack people.
+- **Keep it honest:** Only submit verified links, accurate pricing/license details, and working templates.
+- **No spam or self-promotion abuse:** Do not post affiliate links, AI-generated PR spam, or off-topic promotions.
+- **Protect safety and privacy:** Never share someone else's private information or link to malware/phishing sites.
 
-We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
-
-## Our Standards
-
-Examples of behavior that contributes to a positive environment for our community include:
-
-- Demonstrating empathy and kindness toward other people
-- Being respectful of differing opinions, viewpoints, and experiences
-- Giving and gracefully accepting constructive feedback
-- Focusing on what is best for the builders, students, and open-source community using this toolkit
-
-Examples of unacceptable behavior include:
-
-- The use of sexualized language or imagery, and sexual attention or advances of any kind
-- Trolling, insulting or derogatory comments, and personal or political attacks
-- Public or private harassment
-- Publishing others' private information, such as a physical or email address, without their explicit permission
-- Submitting spam, affiliate links, malware, or intentionally misleading tool claims
-
-## Enforcement Responsibilities
-
-Project maintainers are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior that they deem inappropriate, threatening, offensive, or harmful.
-
-## Scope
-
-This Code of Conduct applies within all repository spaces (issues, pull requests, discussions) and whenever an individual officially represents the project in public spaces.
-
-## Enforcement
-
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainer via GitHub Issues (for non-private concerns) or by contacting `@AyanSen-in` via GitHub profile contact channels. All complaints will be reviewed and investigated promptly and fairly.
-
-## Attribution
-
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1, available at https://www.contributor-covenant.org/version/2/1/code_of_conduct.html.
+Maintainers may close PRs, delete spam, or restrict accounts that violate these rules. Report issues directly to `@AyanSen-in` via GitHub.
