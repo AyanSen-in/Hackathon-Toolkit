@@ -1,0 +1,69 @@
+name: Propose or Add a Tool
+description: Submit a high-signal developer tool for inclusion in Hackathon Toolkit (150-200 tool cap).
+title: "[Tool]: "
+labels: ["tool-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing! Remember our cap is **150–200 tools** (`One Best Tool Per Niche`). Read [Selection Rules](../../docs/04-selection-and-deduplication.md) first.
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool Name
+      placeholder: e.g., Excalidraw
+    validations:
+      required: true
+  - type: input
+    id: tool_url
+    attributes:
+      label: Official HTTPS URL (no affiliate/referral params)
+      placeholder: https://excalidraw.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Lifecycle Stage (01–18)
+      options:
+        - "Stage 01: Idea Generation & Hackathon Discovery"
+        - "Stage 02: Research & Market Intelligence"
+        - "Stage 03: Documentation, Notes & Architecture Diagrams"
+        - "Stage 04: UI/UX Design, Wireframing & Visual Assets"
+        - "Stage 05: Coding Environments, Terminals & Version Control"
+        - "Stage 06: AI Engineering, LLMs, Agents & Vector Search"
+        - "Stage 07: Frontend & Mobile Frameworks"
+        - "Stage 08: Backend Frameworks, Auth & BaaS"
+        - "Stage 09: Databases, Caching & File Storage"
+        - "Stage 10: Automation, Workflows & Webhooks"
+        - "Stage 11: Public APIs & Developer Utilities"
+        - "Stage 12: Communication, Voice Typing & Transcription"
+        - "Stage 13: Media Creation, Screen Recording & Assets"
+        - "Stage 14: Testing, API Clients & Debugging"
+        - "Stage 15: Security, Secrets & Vulnerability Scanning"
+        - "Stage 16: Deployment, Containers & DevOps"
+        - "Stage 17: Monitoring, Logging & Analytics"
+        - "Stage 18: Presentation, Pitching & Student Perks"
+    validations:
+      required: true
+  - type: textarea
+    id: problem_solved
+    attributes:
+      label: What specific problem does it solve?
+      placeholder: Concise 1-line problem statement
+    validations:
+      required: true
+  - type: input
+    id: pricing_license
+    attributes:
+      label: Pricing Badge, License & Hosting Model
+      placeholder: e.g., 🟢 Open Source · MIT · Web / Self-hosted
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Verified Free Tier / Usage Limits & Verification Source
+      placeholder: e.g., Unlimited free app (verified on pricing page 2026-12-09)
+    validations:
+      required: true

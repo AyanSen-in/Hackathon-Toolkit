@@ -1,0 +1,25 @@
+name: Report Outdated Tool or Broken Link
+description: Flag changed pricing, dead URLs, or inaccurate license metadata.
+title: "[Outdated]: "
+labels: ["maintenance"]
+body:
+  - type: input
+    id: tool_name
+    attributes:
+      label: Tool Name
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What changed or broke?
+      placeholder: e.g., Free tier removed on 2026-12, URL redirects to..., or license changed to...
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official Source / Pricing Page URL
+      placeholder: https://...
+    validations:
+      required: true

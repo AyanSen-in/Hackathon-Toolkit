@@ -1,13 +1,16 @@
 {
   "name": "hackathon-toolkit",
-  "version": "0.1.0",
-  "description": "Curated hackathon tools, playbooks, and zero-friction starter templates.",
+  "version": "3.0.0",
+  "description": "Curated lifecycle-ordered hackathon tools directory, playbooks, and zero-friction starter templates.",
   "type": "module",
   "bin": {
     "hackathon-toolkit": "./scripts/create.mjs"
   },
   "scripts": {
-    "create": "node ./scripts/create.mjs"
+    "create": "node ./scripts/create.mjs",
+    "validate": "node ./scripts/validate-tools.mjs",
+    "export:json": "node ./scripts/validate-tools.mjs --export",
+    "check:export": "node ./scripts/validate-tools.mjs --check-export"
   },
   "engines": {
     "node": ">=18.0.0"
