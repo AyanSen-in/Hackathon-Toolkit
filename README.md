@@ -1,7 +1,7 @@
 # Hackathon Toolkit
 
 > **From blank idea to deployed, judge-ready product.**  
-> A curated, lifecycle-ordered directory of **173 verified tools** (strictly capped at 150–200), **5 runnable starter templates**, a **1-command CLI generator**, and **hackathon execution playbooks**.
+> A curated, lifecycle-ordered directory of **174 verified tools** (strictly capped at 150–200), **5 runnable starter templates**, a **1-command CLI generator**, and **hackathon execution playbooks**.
 
 Students and builders lose hours in 24-to-72-hour hackathons searching for tools, guessing which ones are actually free vs. open source vs. paid, and wiring up boilerplates from scratch. Bookmark this repository, follow the stages sequentially from **Ideation** to **Pitching**, or scaffold an app in 10 seconds:
 
@@ -386,6 +386,7 @@ Craft winning decks, polish your GitHub README, and unlock thousands in student 
 | **[Figma for Education](https://www.figma.com/education/)** | Unlock Figma Professional unlimited files & Dev Mode for students | 🔵 Free (Verified Student) | Proprietary | Cloud | Free with student verification (`2026-12-09`) |
 | **[Azure for Students](https://azure.microsoft.com/en-us/free/students/)** | Get $100 Azure cloud credit with zero credit card required | 🔵 Free (Verified Student) | Proprietary | Cloud | $100/yr free credit for verified university students (`2026-12-09`) |
 | **[AWS Educate](https://aws.amazon.com/education/awseducate/)** | Access free AWS cloud labs and learning sandboxes for students | 🔵 Free | Proprietary | Cloud | Free student registration (`2026-12-09`) |
+| **[Stack Credits](https://github.com/FlicLabs/creditable-mcp/tree/main/plugins/stack-credits)** | Match npm and Python dependencies to startup credit programs before deployment | 🟢 Open Source · 🔵 Free | MIT | CLI | Local scan of 250 package names across 48 providers. Each provider decides eligibility (`2026-12-14`) |
 
 ---
 
