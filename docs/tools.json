@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.0.0",
-  "generatedAt": "2026-12-09T06:14:17.262Z",
-  "totalTools": 173,
+  "generatedAt": "2026-12-14T16:05:49.302Z",
+  "totalTools": 174,
   "stageCount": 18,
   "stages": [
     {
@@ -2925,6 +2925,23 @@
           "hosting": "Cloud",
           "limits": "Free student registration",
           "lastVerified": "2026-12-09"
+        },
+        {
+          "id": "stack-credits",
+          "name": "Stack Credits",
+          "url": "https://github.com/FlicLabs/creditable-mcp/tree/main/plugins/stack-credits",
+          "stageNumber": 18,
+          "stageTitle": "Presentation, Pitching & Student Perks",
+          "problemSolved": "Match npm and Python dependencies to startup credit programs before deployment",
+          "classifications": [
+            "Open Source",
+            "Free"
+          ],
+          "typeRaw": "🟢 Open Source · 🔵 Free",
+          "license": "MIT",
+          "hosting": "CLI",
+          "limits": "Local scan of 250 package names across 48 providers. Each provider decides eligibility",
+          "lastVerified": "2026-12-14"
         }
       ]
     }
@@ -5745,6 +5762,23 @@
       "hosting": "Cloud",
       "limits": "Free student registration",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "stack-credits",
+      "name": "Stack Credits",
+      "url": "https://github.com/FlicLabs/creditable-mcp/tree/main/plugins/stack-credits",
+      "stageNumber": 18,
+      "stageTitle": "Presentation, Pitching & Student Perks",
+      "problemSolved": "Match npm and Python dependencies to startup credit programs before deployment",
+      "classifications": [
+        "Open Source",
+        "Free"
+      ],
+      "typeRaw": "🟢 Open Source · 🔵 Free",
+      "license": "MIT",
+      "hosting": "CLI",
+      "limits": "Local scan of 250 package names across 48 providers. Each provider decides eligibility",
+      "lastVerified": "2026-12-14"
     }
   ]
 }
